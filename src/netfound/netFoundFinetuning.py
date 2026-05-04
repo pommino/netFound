@@ -20,12 +20,12 @@ from torch.distributed.elastic.multiprocessing.errors import record
 from datasets.distributed import split_dataset_by_node
 from transformers import HfArgumentParser, TrainingArguments
 
-from modules.metrics import classif_metrics, regression_metrics
-from modules import utils
-from modules.netFoundDataCollator import DataCollatorForFlowClassification
-from modules.netFoundModels import netFoundFinetuningModel
-from modules.netFoundTrainer import netFoundTrainer
-from modules.netFoundTokenizer import netFoundTokenizer
+from netfound.modules.metrics import classif_metrics, regression_metrics
+from netfound.modules import utils
+from netfound.modules.netFoundDataCollator import DataCollatorForFlowClassification
+from netfound.modules.netFoundModels import netFoundFinetuningModel
+from netfound.modules.netFoundTrainer import netFoundTrainer
+from netfound.modules.netFoundTokenizer import netFoundTokenizer
 
 random.seed(42)
 

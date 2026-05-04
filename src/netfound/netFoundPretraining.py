@@ -21,13 +21,13 @@ from torch.distributed.elastic.multiprocessing.errors import record
 from datasets.distributed import split_dataset_by_node
 from transformers import HfArgumentParser, TrainingArguments
 
-from modules.metrics import pretraining_metrics, preprocess_logits_for_metrics
-from modules import utils
-from modules.samplers import netFoundLengthBucketedIterable
-from modules.netFoundDataCollator import DataCollatorWithMeta
-from modules.netFoundModels import netFoundLanguageModelling
-from modules.netFoundTrainer import netFoundTrainer
-from modules.netFoundTokenizer import netFoundTokenizer
+from netfound.modules.metrics import pretraining_metrics, preprocess_logits_for_metrics
+from netfound.modules import utils
+from netfound.modules.samplers import netFoundLengthBucketedIterable
+from netfound.modules.netFoundDataCollator import DataCollatorWithMeta
+from netfound.modules.netFoundModels import netFoundLanguageModelling
+from netfound.modules.netFoundTrainer import netFoundTrainer
+from netfound.modules.netFoundTokenizer import netFoundTokenizer
 
 random.seed(42)
 

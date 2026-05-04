@@ -1,0 +1,31 @@
+[project]
+name = "netfound"
+version = "2.0"
+description = "netFound is designed to learn spatial-temporal relationships from raw network traffic, making it a powerful tool for network analysis, anomaly detection, and traffic prediction."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "accelerate==1.12.0",
+    "datasets==3.1.0",
+    "fsspec>=2024.9.0",
+    "graphviz>=0.21",
+    "matplotlib>=3.10.8",
+    "packaging>=26.0",
+    "pcap-splitter>=1.0.0",
+    "pyarrow==22.0.0",
+    "pytest>=9.0.3",
+    "python-dateutil>=2.9.0.post0",
+    "scapy>=2.7.0",
+    "scikit-learn>=1.8.0",
+    "scipy>=1.17.1",
+    "seaborn>=0.13.2",
+    "tensorboard>=2.20.0",
+    "torch==2.9.1",
+    "torchinfo>=1.8.0",
+    "tqdm>=4.67.3",
+    "transformers==4.57.3",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.8,<0.12.0"]
+build-backend = "uv_build"

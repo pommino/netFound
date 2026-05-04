@@ -4,7 +4,7 @@ import torch.nn as nn
 from dataclasses import dataclass
 from typing import Optional, Tuple
 
-from modules.netFoundAttentions import FlashSelfAttention, RobertaAttention, RoFormerAttention
+from netfound.modules.netFoundAttentions import FlashSelfAttention, RobertaAttention, RoFormerAttention
 
 from transformers.utils import ModelOutput
 from transformers.activations import gelu_new

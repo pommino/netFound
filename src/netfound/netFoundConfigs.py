@@ -1,4 +1,4 @@
-from modules.netFoundConfigBase import netFoundNoPayloadConfig
+from netfound.modules.netFoundConfigBase import netFoundNoPayloadConfig
 
 
 

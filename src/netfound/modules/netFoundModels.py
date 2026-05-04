@@ -5,11 +5,11 @@ import torch.nn as nn
 from transformers import PreTrainedModel
 from transformers.modeling_outputs import MaskedLMOutput, SequenceClassifierOutput
 
-from modules.netFoundEmbeddings import netFoundRoformerEmbeddings, netFoundRobertaEmbeddings
-from modules.netFoundLayers import netFoundEncoder, BaseModelOutputWithFlowAttentions, LMHead
-from modules.netFoundPoolings import AttentivePooling, poolingByAttention 
+from netfound.modules.netFoundEmbeddings import netFoundRoformerEmbeddings, netFoundRobertaEmbeddings
+from netfound.modules.netFoundLayers import netFoundEncoder, BaseModelOutputWithFlowAttentions, LMHead
+from netfound.modules.netFoundPoolings import AttentivePooling, poolingByAttention 
 
-import modules.utils as utils
+import netfound.modules.utils as utils
 
 logger = utils.get_logger(__name__)
 

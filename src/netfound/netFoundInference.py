@@ -26,10 +26,10 @@ from torch.distributed.elastic.multiprocessing.errors import record
 from tqdm.auto import tqdm
 from transformers import HfArgumentParser, TrainingArguments
 
-from modules import utils
-from modules.netFoundDataCollator import SimpleDataCollator
-from modules.netFoundModels import netFoundLanguageModelling
-from modules.netFoundTokenizer import netFoundTokenizer
+from netfound.modules import utils
+from netfound.modules.netFoundDataCollator import SimpleDataCollator
+from netfound.modules.netFoundModels import netFoundLanguageModelling
+from netfound.modules.netFoundTokenizer import netFoundTokenizer
 
 
 @dataclass

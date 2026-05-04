@@ -1,6 +1,6 @@
 from transformers import PretrainedConfig
 
-from modules.netFoundTokenizer import netFoundTokenizer
+from netfound.modules.netFoundTokenizer import netFoundTokenizer
 
 
 class netFoundConfig(PretrainedConfig):

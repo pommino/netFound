@@ -4,7 +4,7 @@ from transformers.data import DefaultDataCollator
 from typing import Any, Dict, List, Union
 import numpy as np
 import random
-from modules.utils import get_logger
+from netfound.modules.utils import get_logger
 
 logger = get_logger(name=__name__)
 
